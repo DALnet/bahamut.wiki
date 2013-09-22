@@ -3,7 +3,7 @@ Trying to compile and install from this repository is a bit baffling for an auto
 I eventually found a sequence of commands that worked [here][1], and thought I'd share it on this wiki to help future newbies stumble on it.
 
 ```sh
-libtoolize --force
+libtoolize --force # or on OS X + homebrew, glibtoolize --force
 aclocal
 autoheader
 automake --force-missing --add-missing

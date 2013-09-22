@@ -9,8 +9,8 @@ autoheader
 automake --force-missing --add-missing
 autoconf
 ./configure
-./make
-./make install
+make
+make install
 ```
 
 [1]: http://askubuntu.com/a/27679
